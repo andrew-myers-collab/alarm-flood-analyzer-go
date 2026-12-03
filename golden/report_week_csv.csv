@@ -1,0 +1,23 @@
+console,metric,name,value,display,guidance,status,band,detail
+AREA-1,AFM01,rate per hour,3.4226190476190474,3.4,guidance <= 6 (max 12),within,,
+AREA-1,AFM02,average per 10 min,0.5704365079365079,0.6,,info,,
+AREA-1,AFM03,peak per 10 min,25,25,guidance <= 10,exceeds,,
+AREA-1,AFM04,periods in flood,0.1984126984126984,0.2%,guidance <= 1.0%,within,,
+AREA-1,AFM05,flood episodes,1,1,,info,,
+AREA-1,AFM06,top-10 share,22.26086956521739,22.3%,guidance <= 5.0%,exceeds,,
+AREA-1,AFM07,chattering tags,1,1,,exceeds,,DEMO-PT-101.HI (3 episodes)
+AREA-1,AFM08,stale alarms (max/day),1,1,guidance <= 5,within,,
+AREA-1,AFM09,standing alarms (max),4,4,guidance <= 10,within,,mean 1.5
+AREA-1,AFM10,priority mix % L/M/H,,77.9/13.9/8.2,targets 80/15/5 +-10,within,,
+AREA-1,AFM11,unacknowledged at end,58,58,,info,,
+AREA-2,AFM01,rate per hour,4.607142857142857,4.6,guidance <= 6 (max 12),within,,
+AREA-2,AFM02,average per 10 min,0.7678571428571429,0.8,,info,,
+AREA-2,AFM03,peak per 10 min,6,6,guidance <= 10,within,,
+AREA-2,AFM04,periods in flood,0.0,0.0%,guidance <= 1.0%,within,,
+AREA-2,AFM05,flood episodes,0,0,,info,,
+AREA-2,AFM06,top-10 share,51.03359173126615,51.0%,guidance <= 5.0%,exceeds,,
+AREA-2,AFM07,chattering tags,0,0,,within,,
+AREA-2,AFM08,stale alarms (max/day),0,0,guidance <= 5,within,,
+AREA-2,AFM09,standing alarms (max),12,12,guidance <= 10,exceeds,,mean 0.6
+AREA-2,AFM10,priority mix % L/M/H,,46.6/11.4/42.0,targets 80/15/5 +-10,exceeds,,
+AREA-2,AFM11,unacknowledged at end,16,16,,info,,

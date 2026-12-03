@@ -1,0 +1,32 @@
+{
+  "findings": [
+    {
+      "code": "ALG004",
+      "severity": "info",
+      "file": null,
+      "line": null,
+      "message": "tag state at log start is unknown; assumed inactive at 2026-11-03T08:00:00.000-06:00"
+    },
+    {
+      "code": "ALG001",
+      "severity": "error",
+      "file": "defects.csv",
+      "line": 4,
+      "message": "bad timestamp 'not-a-time'; row skipped"
+    },
+    {
+      "code": "ALG002",
+      "severity": "warning",
+      "file": "defects.csv",
+      "line": 6,
+      "message": "ACT while active: AREA-1 DEMO-AT-402.LO; not counted"
+    },
+    {
+      "code": "ALG003",
+      "severity": "warning",
+      "file": "defects.csv",
+      "line": 8,
+      "message": "RTN while inactive: AREA-1 DEMO-XV-403.HI; ignored"
+    }
+  ]
+}

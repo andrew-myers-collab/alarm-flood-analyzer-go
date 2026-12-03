@@ -1,0 +1,2 @@
+console,start,end,minutes,annunciations,peak,top_tags
+AREA-1,2026-11-04T10:00:00-06:00,2026-11-04T10:40:00-06:00,40,54,25,DEMO-FL-001.HI=1;DEMO-FL-002.HI=1;DEMO-FL-003.HI=1

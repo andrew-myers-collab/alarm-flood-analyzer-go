@@ -1,0 +1,30 @@
+console CTRL-A   window 3.0 days   annunciations 56
+AFM01  rate per hour             0.8            guidance <= 6 (max 12)            within guidance
+AFM02  average per 10 min        0.1
+AFM03  peak per 10 min           12             guidance <= 10                    exceeds guidance
+AFM04  periods in flood          0.5%           guidance <= 1.0%                  within guidance
+AFM05  flood episodes            2              2026-11-05 08:00-08:30, 20 alarms
+                                                2026-11-05 14:00-14:20, 10 alarms
+                                                total 50 min
+AFM06  top-10 share              55.4%          guidance <= 5.0%                  exceeds guidance
+AFM07  chattering tags           1              DEMO-LT-007.HI (2 episodes)       exceeds guidance
+AFM08  stale alarms (max/day)    19             guidance <= 5                     exceeds guidance
+AFM09  standing alarms (max)     19             guidance <= 10  mean 15.9         exceeds guidance
+AFM10  priority mix % L/M/H      87.5/5.4/7.1   targets 80/15/5 +-10              within guidance
+AFM11  unacknowledged at end     23
+
+console CTRL-B   window 3.0 days   annunciations 30
+AFM01  rate per hour             0.4            guidance <= 6 (max 12)            within guidance
+AFM02  average per 10 min        0.1
+AFM03  peak per 10 min           2              guidance <= 10                    within guidance
+AFM04  periods in flood          0.0%           guidance <= 1.0%                  within guidance
+AFM05  flood episodes            0
+AFM06  top-10 share              100.0%         guidance <= 5.0%                  exceeds guidance
+AFM07  chattering tags           0                                                within guidance
+AFM08  stale alarms (max/day)    0              guidance <= 5                     within guidance
+AFM09  standing alarms (max)     1              guidance <= 10  mean 0.0          within guidance
+AFM10  priority mix % L/M/H      33.3/33.3/33.3 targets 80/15/5 +-10              exceeds guidance
+AFM11  unacknowledged at end     7
+
+data findings: 5 errors, 2 warnings, 1 info (run check for detail)
+Metrics follow the style of public alarm management guidance. This is not a conformance assessment.

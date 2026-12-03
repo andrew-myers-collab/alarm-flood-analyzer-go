@@ -1,0 +1,9 @@
+code,severity,file,line,message
+ALG004,info,,,tag state at log start is unknown; assumed inactive at 2026-11-05T01:00:00.000-06:00
+ALG001,error,mixed_a.csv,116,bad timestamp '2026-11-05T10:00:00'; row skipped
+ALG001,error,mixed_a.csv,117,bad priority 'URGENT'; row skipped
+ALG001,error,mixed_a.csv,118,bad event 'CLEAR'; row skipped
+ALG001,error,mixed_a.csv,119,empty console or tag; row skipped
+ALG001,error,mixed_a.csv,120,row has fewer than 5 fields; row skipped
+ALG002,warning,mixed_a.csv,114,ACT while active: CTRL-A DEMO-PZ-000.HI; not counted
+ALG003,warning,mixed_a.csv,115,RTN while inactive: CTRL-A DEMO-XX-001.HI; ignored

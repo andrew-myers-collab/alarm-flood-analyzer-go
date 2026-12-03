@@ -1,0 +1,28 @@
+console AREA-1   window 7.0 days   annunciations 575
+AFM01  rate per hour             3.4            guidance <= 6 (max 12)            within guidance
+AFM02  average per 10 min        0.6
+AFM03  peak per 10 min           25             guidance <= 10                    exceeds guidance
+AFM04  periods in flood          0.2%           guidance <= 1.0%                  within guidance
+AFM05  flood episodes            1              2026-11-04 10:00-10:40, 54 alarms
+AFM06  top-10 share              22.3%          guidance <= 5.0%                  exceeds guidance
+AFM07  chattering tags           1              DEMO-PT-101.HI (3 episodes)       exceeds guidance
+AFM08  stale alarms (max/day)    1              guidance <= 5                     within guidance
+AFM09  standing alarms (max)     4              guidance <= 10  mean 1.5          within guidance
+AFM10  priority mix % L/M/H      77.9/13.9/8.2  targets 80/15/5 +-10              within guidance
+AFM11  unacknowledged at end     58
+
+console AREA-2   window 7.0 days   annunciations 774
+AFM01  rate per hour             4.6            guidance <= 6 (max 12)            within guidance
+AFM02  average per 10 min        0.8
+AFM03  peak per 10 min           6              guidance <= 10                    within guidance
+AFM04  periods in flood          0.0%           guidance <= 1.0%                  within guidance
+AFM05  flood episodes            0
+AFM06  top-10 share              51.0%          guidance <= 5.0%                  exceeds guidance
+AFM07  chattering tags           0                                                within guidance
+AFM08  stale alarms (max/day)    0              guidance <= 5                     within guidance
+AFM09  standing alarms (max)     12             guidance <= 10  mean 0.6          exceeds guidance
+AFM10  priority mix % L/M/H      46.6/11.4/42.0 targets 80/15/5 +-10              exceeds guidance
+AFM11  unacknowledged at end     16
+
+data findings: 0 errors, 0 warnings, 1 info (run check for detail)
+Metrics follow the style of public alarm management guidance. This is not a conformance assessment.

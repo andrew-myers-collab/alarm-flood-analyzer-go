@@ -1,0 +1,2 @@
+# Keep golden inputs and outputs byte for byte (one input uses CRLF on purpose).
+golden/** -text

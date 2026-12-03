@@ -1,0 +1,2 @@
+CTRL-A  2026-11-05 08:00 to 2026-11-05 08:30  30 min  20 alarms  peak 12 per period  top: DEMO-FL-000.HI (3), DEMO-FL-001.HI (3), DEMO-FL-002.HI (3)
+CTRL-A  2026-11-05 14:00 to 2026-11-05 14:20  20 min  10 alarms  peak 10 per period  top: DEMO-PZ-000.HI (1), DEMO-PZ-001.HI (1), DEMO-PZ-002.HI (1)

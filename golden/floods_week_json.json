@@ -1,0 +1,26 @@
+{
+  "episodes": [
+    {
+      "start": "2026-11-04T10:00:00.000-06:00",
+      "end": "2026-11-04T10:40:00.000-06:00",
+      "minutes": 40,
+      "annunciations": 54,
+      "peak": 25,
+      "top_tags": [
+        {
+          "tag": "DEMO-FL-001.HI",
+          "count": 1
+        },
+        {
+          "tag": "DEMO-FL-002.HI",
+          "count": 1
+        },
+        {
+          "tag": "DEMO-FL-003.HI",
+          "count": 1
+        }
+      ],
+      "console": "AREA-1"
+    }
+  ]
+}

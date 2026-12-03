@@ -1,0 +1,9 @@
+# Go build output
+/alarm-flood-analyzer-go
+/alarm-flood-analyzer-go.exe
+*.exe
+*.test
+*.out
+demo-output.txt
+.idea/
+.vscode/

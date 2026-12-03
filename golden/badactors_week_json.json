@@ -1,0 +1,176 @@
+{
+  "consoles": [
+    {
+      "console": "AREA-1",
+      "annunciations": 575,
+      "tags": [
+        {
+          "rank": 1,
+          "tag": "DEMO-SW-494.HI",
+          "annunciations": 16,
+          "pct": 2.782608695652174,
+          "cum_pct": 2.782608695652174,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 2,
+          "tag": "DEMO-VT-425.HI",
+          "annunciations": 15,
+          "pct": 2.608695652173913,
+          "cum_pct": 5.391304347826087,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 3,
+          "tag": "DEMO-XV-442.LO",
+          "annunciations": 14,
+          "pct": 2.4347826086956523,
+          "cum_pct": 7.826086956521739,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 4,
+          "tag": "DEMO-AT-471.LO",
+          "annunciations": 12,
+          "pct": 2.0869565217391304,
+          "cum_pct": 9.91304347826087,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 5,
+          "tag": "DEMO-AT-481.HI",
+          "annunciations": 12,
+          "pct": 2.0869565217391304,
+          "cum_pct": 12.0,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 6,
+          "tag": "DEMO-PT-101.HI",
+          "annunciations": 12,
+          "pct": 2.0869565217391304,
+          "cum_pct": 14.08695652173913,
+          "chatter_episodes": 3
+        },
+        {
+          "rank": 7,
+          "tag": "DEMO-TT-410.HI",
+          "annunciations": 12,
+          "pct": 2.0869565217391304,
+          "cum_pct": 16.17391304347826,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 8,
+          "tag": "DEMO-VT-415.LO",
+          "annunciations": 12,
+          "pct": 2.0869565217391304,
+          "cum_pct": 18.26086956521739,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 9,
+          "tag": "DEMO-XV-412.HI",
+          "annunciations": 12,
+          "pct": 2.0869565217391304,
+          "cum_pct": 20.347826086956523,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 10,
+          "tag": "DEMO-AT-431.LO",
+          "annunciations": 11,
+          "pct": 1.9130434782608696,
+          "cum_pct": 22.26086956521739,
+          "chatter_episodes": 0
+        }
+      ]
+    },
+    {
+      "console": "AREA-2",
+      "annunciations": 774,
+      "tags": [
+        {
+          "rank": 1,
+          "tag": "DEMO-FT-310.LO",
+          "annunciations": 300,
+          "pct": 38.75968992248062,
+          "cum_pct": 38.75968992248062,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 2,
+          "tag": "DEMO-AT-421.HI",
+          "annunciations": 11,
+          "pct": 1.421188630490956,
+          "cum_pct": 40.18087855297158,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 3,
+          "tag": "DEMO-AT-451.LO",
+          "annunciations": 11,
+          "pct": 1.421188630490956,
+          "cum_pct": 41.60206718346253,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 4,
+          "tag": "DEMO-PDT-473.LO",
+          "annunciations": 11,
+          "pct": 1.421188630490956,
+          "cum_pct": 43.02325581395349,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 5,
+          "tag": "DEMO-VT-425.HI",
+          "annunciations": 11,
+          "pct": 1.421188630490956,
+          "cum_pct": 44.44444444444444,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 6,
+          "tag": "DEMO-XV-412.HI",
+          "annunciations": 11,
+          "pct": 1.421188630490956,
+          "cum_pct": 45.8656330749354,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 7,
+          "tag": "DEMO-AT-431.LO",
+          "annunciations": 10,
+          "pct": 1.2919896640826873,
+          "cum_pct": 47.15762273901809,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 8,
+          "tag": "DEMO-AT-461.HI",
+          "annunciations": 10,
+          "pct": 1.2919896640826873,
+          "cum_pct": 48.44961240310077,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 9,
+          "tag": "DEMO-AT-491.LO",
+          "annunciations": 10,
+          "pct": 1.2919896640826873,
+          "cum_pct": 49.741602067183464,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 10,
+          "tag": "DEMO-PDT-413.LO",
+          "annunciations": 10,
+          "pct": 1.2919896640826873,
+          "cum_pct": 51.03359173126615,
+          "chatter_episodes": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "period_minutes": 15,
+  "flood_start": 8,
+  "flood_end": 3,
+  "rate_per_hour_acceptable": 2.5,
+  "chatter_window_s": 90,
+  "stale_hours": 12,
+  "priority_targets": {"HIGH": 20},
+  "priority_tolerance_pct": 7.5
+}

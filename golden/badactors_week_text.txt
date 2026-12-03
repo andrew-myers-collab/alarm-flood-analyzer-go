@@ -1,0 +1,15 @@
+console AREA-1   annunciations 575
+  #  tag                    count       %   cum %  chatter episodes
+  1  DEMO-SW-494.HI            16    2.8%    2.8%  0
+  2  DEMO-VT-425.HI            15    2.6%    5.4%  0
+  3  DEMO-XV-442.LO            14    2.4%    7.8%  0
+  4  DEMO-AT-471.LO            12    2.1%    9.9%  0
+  5  DEMO-AT-481.HI            12    2.1%   12.0%  0
+
+console AREA-2   annunciations 774
+  #  tag                    count       %   cum %  chatter episodes
+  1  DEMO-FT-310.LO           300   38.8%   38.8%  0
+  2  DEMO-AT-421.HI            11    1.4%   40.2%  0
+  3  DEMO-AT-451.LO            11    1.4%   41.6%  0
+  4  DEMO-PDT-473.LO           11    1.4%   43.0%  0
+  5  DEMO-VT-425.HI            11    1.4%   44.4%  0

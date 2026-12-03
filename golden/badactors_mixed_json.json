@@ -1,0 +1,80 @@
+{
+  "consoles": [
+    {
+      "console": "CTRL-A",
+      "annunciations": 56,
+      "tags": [
+        {
+          "rank": 1,
+          "tag": "DEMO-LT-007.HI",
+          "annunciations": 9,
+          "pct": 16.071428571428573,
+          "cum_pct": 16.071428571428573,
+          "chatter_episodes": 2
+        },
+        {
+          "rank": 2,
+          "tag": "DEMO-FL-000.HI",
+          "annunciations": 3,
+          "pct": 5.357142857142857,
+          "cum_pct": 21.428571428571427,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 3,
+          "tag": "DEMO-FL-001.HI",
+          "annunciations": 3,
+          "pct": 5.357142857142857,
+          "cum_pct": 26.785714285714285,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 4,
+          "tag": "DEMO-FL-002.HI",
+          "annunciations": 3,
+          "pct": 5.357142857142857,
+          "cum_pct": 32.142857142857146,
+          "chatter_episodes": 0
+        }
+      ]
+    },
+    {
+      "console": "CTRL-B",
+      "annunciations": 30,
+      "tags": [
+        {
+          "rank": 1,
+          "tag": "DEMO-TB-000.HI",
+          "annunciations": 5,
+          "pct": 16.666666666666668,
+          "cum_pct": 16.666666666666668,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 2,
+          "tag": "DEMO-TB-001.HI",
+          "annunciations": 5,
+          "pct": 16.666666666666668,
+          "cum_pct": 33.333333333333336,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 3,
+          "tag": "DEMO-TB-002.HI",
+          "annunciations": 4,
+          "pct": 13.333333333333334,
+          "cum_pct": 46.666666666666664,
+          "chatter_episodes": 0
+        },
+        {
+          "rank": 4,
+          "tag": "DEMO-TB-003.HI",
+          "annunciations": 4,
+          "pct": 13.333333333333334,
+          "cum_pct": 60.0,
+          "chatter_episodes": 0
+        }
+      ]
+    }
+  ]
+}

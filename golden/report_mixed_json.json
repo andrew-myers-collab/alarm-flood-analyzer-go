@@ -1,0 +1,435 @@
+{
+  "note": "Metrics follow the style of public alarm management guidance. This is not a conformance assessment.",
+  "thresholds": {
+    "period_minutes": 10,
+    "flood_start": 10,
+    "flood_end": 5,
+    "rate_per_hour_acceptable": 6,
+    "rate_per_hour_max": 12,
+    "max_per_period": 10,
+    "pct_periods_in_flood": 1.0,
+    "top10_share_pct": 5.0,
+    "chatter_count": 3,
+    "chatter_window_s": 60,
+    "stale_hours": 24,
+    "stale_max": 5,
+    "standing_max": 10,
+    "priority_targets": {
+      "LOW": 80,
+      "MEDIUM": 15,
+      "HIGH": 5
+    },
+    "priority_tolerance_pct": 10
+  },
+  "window": {
+    "start": "2026-11-05T00:00:00.000-06:00",
+    "end": "2026-11-08T00:00:00.000-06:00"
+  },
+  "consoles": [
+    {
+      "console": "CTRL-A",
+      "window_hours": 72.0,
+      "periods": 432,
+      "annunciations": 56,
+      "metrics": {
+        "AFM01": {
+          "name": "rate per hour",
+          "value": 0.7777777777777778,
+          "threshold": {
+            "acceptable": 6,
+            "max": 12
+          },
+          "status": "within",
+          "band": null,
+          "detail": "",
+          "data": {}
+        },
+        "AFM02": {
+          "name": "average per 10 min",
+          "value": 0.12962962962962962,
+          "threshold": null,
+          "status": "info",
+          "band": null,
+          "detail": "",
+          "data": {}
+        },
+        "AFM03": {
+          "name": "peak per 10 min",
+          "value": 12,
+          "threshold": 10,
+          "status": "exceeds",
+          "band": null,
+          "detail": "",
+          "data": {}
+        },
+        "AFM04": {
+          "name": "periods in flood",
+          "value": 0.46296296296296297,
+          "threshold": 1.0,
+          "status": "within",
+          "band": null,
+          "detail": "",
+          "data": {
+            "flood_periods": 2,
+            "periods": 432
+          }
+        },
+        "AFM05": {
+          "name": "flood episodes",
+          "value": 2,
+          "threshold": null,
+          "status": "info",
+          "band": null,
+          "detail": "",
+          "data": {
+            "total_minutes": 50,
+            "episodes": [
+              {
+                "start": "2026-11-05T08:00:00.000-06:00",
+                "end": "2026-11-05T08:30:00.000-06:00",
+                "minutes": 30,
+                "annunciations": 20,
+                "peak": 12,
+                "top_tags": [
+                  {
+                    "tag": "DEMO-FL-000.HI",
+                    "count": 3
+                  },
+                  {
+                    "tag": "DEMO-FL-001.HI",
+                    "count": 3
+                  },
+                  {
+                    "tag": "DEMO-FL-002.HI",
+                    "count": 3
+                  }
+                ],
+                "console": "CTRL-A"
+              },
+              {
+                "start": "2026-11-05T14:00:00.000-06:00",
+                "end": "2026-11-05T14:20:00.000-06:00",
+                "minutes": 20,
+                "annunciations": 10,
+                "peak": 10,
+                "top_tags": [
+                  {
+                    "tag": "DEMO-PZ-000.HI",
+                    "count": 1
+                  },
+                  {
+                    "tag": "DEMO-PZ-001.HI",
+                    "count": 1
+                  },
+                  {
+                    "tag": "DEMO-PZ-002.HI",
+                    "count": 1
+                  }
+                ],
+                "console": "CTRL-A"
+              }
+            ]
+          }
+        },
+        "AFM06": {
+          "name": "top-10 share",
+          "value": 55.357142857142854,
+          "threshold": 5.0,
+          "status": "exceeds",
+          "band": null,
+          "detail": "",
+          "data": {}
+        },
+        "AFM07": {
+          "name": "chattering tags",
+          "value": 1,
+          "threshold": 0,
+          "status": "exceeds",
+          "band": null,
+          "detail": "DEMO-LT-007.HI (2 episodes)",
+          "data": {
+            "tags": {
+              "DEMO-LT-007.HI": 2
+            }
+          }
+        },
+        "AFM08": {
+          "name": "stale alarms (max/day)",
+          "value": 19,
+          "threshold": 5,
+          "status": "exceeds",
+          "band": null,
+          "detail": "",
+          "data": {
+            "per_day": {
+              "2026-11-05": 0,
+              "2026-11-06": 19,
+              "2026-11-07": 19
+            },
+            "tags": [
+              "DEMO-FX-000.HI",
+              "DEMO-FX-001.HI",
+              "DEMO-FX-002.HI",
+              "DEMO-FX-003.HI",
+              "DEMO-FX-004.HI",
+              "DEMO-FX-005.HI",
+              "DEMO-FY-000.HI",
+              "DEMO-FY-001.HI",
+              "DEMO-LS-900.LO",
+              "DEMO-PZ-000.HI",
+              "DEMO-PZ-001.HI",
+              "DEMO-PZ-002.HI",
+              "DEMO-PZ-003.HI",
+              "DEMO-PZ-004.HI",
+              "DEMO-PZ-005.HI",
+              "DEMO-PZ-006.HI",
+              "DEMO-PZ-007.HI",
+              "DEMO-PZ-008.HI",
+              "DEMO-PZ-009.HI"
+            ]
+          }
+        },
+        "AFM09": {
+          "name": "standing alarms (max)",
+          "value": 19,
+          "threshold": 10,
+          "status": "exceeds",
+          "band": null,
+          "detail": "mean 15.9",
+          "data": {
+            "max": 19,
+            "mean": 15.944444444444445,
+            "snapshots": 72
+          }
+        },
+        "AFM10": {
+          "name": "priority mix % L/M/H",
+          "value": {
+            "LOW": 87.5,
+            "MEDIUM": 5.357142857142857,
+            "HIGH": 7.142857142857143
+          },
+          "threshold": {
+            "targets": {
+              "LOW": 80,
+              "MEDIUM": 15,
+              "HIGH": 5
+            },
+            "tolerance": 10
+          },
+          "status": "within",
+          "band": null,
+          "detail": "",
+          "data": {}
+        },
+        "AFM11": {
+          "name": "unacknowledged at end",
+          "value": 23,
+          "threshold": null,
+          "status": "info",
+          "band": null,
+          "detail": "",
+          "data": {}
+        }
+      }
+    },
+    {
+      "console": "CTRL-B",
+      "window_hours": 72.0,
+      "periods": 432,
+      "annunciations": 30,
+      "metrics": {
+        "AFM01": {
+          "name": "rate per hour",
+          "value": 0.4166666666666667,
+          "threshold": {
+            "acceptable": 6,
+            "max": 12
+          },
+          "status": "within",
+          "band": null,
+          "detail": "",
+          "data": {}
+        },
+        "AFM02": {
+          "name": "average per 10 min",
+          "value": 0.06944444444444445,
+          "threshold": null,
+          "status": "info",
+          "band": null,
+          "detail": "",
+          "data": {}
+        },
+        "AFM03": {
+          "name": "peak per 10 min",
+          "value": 2,
+          "threshold": 10,
+          "status": "within",
+          "band": null,
+          "detail": "",
+          "data": {}
+        },
+        "AFM04": {
+          "name": "periods in flood",
+          "value": 0.0,
+          "threshold": 1.0,
+          "status": "within",
+          "band": null,
+          "detail": "",
+          "data": {
+            "flood_periods": 0,
+            "periods": 432
+          }
+        },
+        "AFM05": {
+          "name": "flood episodes",
+          "value": 0,
+          "threshold": null,
+          "status": "info",
+          "band": null,
+          "detail": "",
+          "data": {
+            "total_minutes": 0,
+            "episodes": []
+          }
+        },
+        "AFM06": {
+          "name": "top-10 share",
+          "value": 100.0,
+          "threshold": 5.0,
+          "status": "exceeds",
+          "band": null,
+          "detail": "",
+          "data": {}
+        },
+        "AFM07": {
+          "name": "chattering tags",
+          "value": 0,
+          "threshold": 0,
+          "status": "within",
+          "band": null,
+          "detail": "",
+          "data": {
+            "tags": {}
+          }
+        },
+        "AFM08": {
+          "name": "stale alarms (max/day)",
+          "value": 0,
+          "threshold": 5,
+          "status": "within",
+          "band": null,
+          "detail": "",
+          "data": {
+            "per_day": {
+              "2026-11-05": 0,
+              "2026-11-06": 0,
+              "2026-11-07": 0
+            },
+            "tags": []
+          }
+        },
+        "AFM09": {
+          "name": "standing alarms (max)",
+          "value": 1,
+          "threshold": 10,
+          "status": "within",
+          "band": null,
+          "detail": "mean 0.0",
+          "data": {
+            "max": 1,
+            "mean": 0.027777777777777776,
+            "snapshots": 72
+          }
+        },
+        "AFM10": {
+          "name": "priority mix % L/M/H",
+          "value": {
+            "LOW": 33.333333333333336,
+            "MEDIUM": 33.333333333333336,
+            "HIGH": 33.333333333333336
+          },
+          "threshold": {
+            "targets": {
+              "LOW": 80,
+              "MEDIUM": 15,
+              "HIGH": 5
+            },
+            "tolerance": 10
+          },
+          "status": "exceeds",
+          "band": null,
+          "detail": "",
+          "data": {}
+        },
+        "AFM11": {
+          "name": "unacknowledged at end",
+          "value": 7,
+          "threshold": null,
+          "status": "info",
+          "band": null,
+          "detail": "",
+          "data": {}
+        }
+      }
+    }
+  ],
+  "findings": [
+    {
+      "code": "ALG004",
+      "severity": "info",
+      "file": null,
+      "line": null,
+      "message": "tag state at log start is unknown; assumed inactive at 2026-11-05T01:00:00.000-06:00"
+    },
+    {
+      "code": "ALG001",
+      "severity": "error",
+      "file": "mixed_a.csv",
+      "line": 116,
+      "message": "bad timestamp '2026-11-05T10:00:00'; row skipped"
+    },
+    {
+      "code": "ALG001",
+      "severity": "error",
+      "file": "mixed_a.csv",
+      "line": 117,
+      "message": "bad priority 'URGENT'; row skipped"
+    },
+    {
+      "code": "ALG001",
+      "severity": "error",
+      "file": "mixed_a.csv",
+      "line": 118,
+      "message": "bad event 'CLEAR'; row skipped"
+    },
+    {
+      "code": "ALG001",
+      "severity": "error",
+      "file": "mixed_a.csv",
+      "line": 119,
+      "message": "empty console or tag; row skipped"
+    },
+    {
+      "code": "ALG001",
+      "severity": "error",
+      "file": "mixed_a.csv",
+      "line": 120,
+      "message": "row has fewer than 5 fields; row skipped"
+    },
+    {
+      "code": "ALG002",
+      "severity": "warning",
+      "file": "mixed_a.csv",
+      "line": 114,
+      "message": "ACT while active: CTRL-A DEMO-PZ-000.HI; not counted"
+    },
+    {
+      "code": "ALG003",
+      "severity": "warning",
+      "file": "mixed_a.csv",
+      "line": 115,
+      "message": "RTN while inactive: CTRL-A DEMO-XX-001.HI; ignored"
+    }
+  ]
+}

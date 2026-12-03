@@ -1,0 +1,5 @@
+ALG004 info    tag state at log start is unknown; assumed inactive at 2026-11-03T08:00:00.000-06:00
+ALG001 error   defects.csv:4 bad timestamp 'not-a-time'; row skipped
+ALG002 warning defects.csv:6 ACT while active: AREA-1 DEMO-AT-402.LO; not counted
+ALG003 warning defects.csv:8 RTN while inactive: AREA-1 DEMO-XV-403.HI; ignored
+data findings: 1 errors, 2 warnings, 1 info

@@ -1,0 +1,15 @@
+console CTRL-A   window 0.1 hours   annunciations 6
+AFM01  rate per hour             n/a                                              n/a
+AFM02  average per 10 min        n/a                                              n/a
+AFM03  peak per 10 min           n/a                                              n/a
+AFM04  periods in flood          n/a                                              n/a
+AFM05  flood episodes            0
+AFM06  top-10 share              100.0%         guidance <= 5.0%                  exceeds guidance
+AFM07  chattering tags           1              DEMO-LT-007.HI (1 episodes)       exceeds guidance
+AFM08  stale alarms (max/day)    0              guidance <= 5                     within guidance
+AFM09  standing alarms (max)     10             guidance <= 10  mean 10.0         within guidance
+AFM10  priority mix % L/M/H      100.0/0.0/0.0  targets 80/15/5 +-10              exceeds guidance
+AFM11  unacknowledged at end     14
+
+data findings: 5 errors, 2 warnings, 1 info (run check for detail)
+Metrics follow the style of public alarm management guidance. This is not a conformance assessment.
