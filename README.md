@@ -1,5 +1,7 @@
 # alarm-flood-analyzer-go
 
+[![ci](https://github.com/andrew-myers-collab/alarm-flood-analyzer-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/alarm-flood-analyzer-go/actions/workflows/ci.yml)
+
 Operators miss the important alarm when a console shows hundreds of alarms an hour, when one tag chatters, or when alarms stand for days. Few sites measure this. This tool reads HMI alarm event logs (CSV) and computes alarm rates, floods, chattering, stale and standing alarms, priority mix, and the top bad actors. It compares each metric with a configurable threshold. The default thresholds are in the style of public alarm management guidance.
 
 This is a Go port of the Python project `alarm-flood-analyzer`. The rules, metric IDs (AFM01 to AFM11), finding codes (ALG001 to ALG004), rounding, output formats, and exit codes are the same. Golden files made with the original check the port.
