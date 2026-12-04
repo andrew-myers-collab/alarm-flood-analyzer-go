@@ -134,3 +134,7 @@ Metrics follow the style of public alarm management guidance. This is not a conf
 - Statuses compare numbers with thresholds. They are not a conformance assessment.
 
 All data is synthetic.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
